@@ -22,7 +22,7 @@
 
 - Windows：[update-win.json](https://gitee.com/zqan/tongtu-release/raw/master/update-win.json)（Gitee raw，主读取地址）
 - Android：[update-android.json](https://gitee.com/zqan/tongtu-release/raw/master/update-android.json)（Gitee raw，主读取地址）
-- 清单中的下载 `url` 为 ghproxy.io 代理的 GitHub 成品直链，并保留 `github_url` 原始直链与 `gitee_url` 备用直链。
+- 清单中的下载地址（`url` / `apk`）统一为 ghproxy.io 代理的 GitHub 成品直链；GitHub 原始直链与 Gitee 备用链接见上表。
 
 Windows 客户端启动后自动检查更新，也可点右上角「检查更新」；Android 客户端在「设备」页底部检查更新，启动后也会静默检查一次。下载完成后均校验大小与 SHA256。
 
