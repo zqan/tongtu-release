@@ -8,13 +8,13 @@
 
 ## 最新版本
 
-当前版本 **1.0.4**，发行页：[GitHub Release](https://github.com/zqan/tongtu-release/releases/tag/tongtu-1.0.4)。Gitee 仓库已废弃，不再提供下载与版本对比。
+当前版本 **1.0.5**，发行页：[GitHub Release](https://github.com/zqan/tongtu-release/releases/tag/tongtu-1.0.5)。Gitee 仓库已废弃，不再提供下载与版本对比。
 
 | 端 | 主下载（ghproxy 代理直链） | GitHub 原始直链 |
 |---|---|---|
-| Windows x64 | [tongtu-1.0.4-windows-x64.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-windows-x64.exe) |
-| Android | [tongtu-1.0.4.apk](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4.apk) |
-| PXE | [tongtu-1.0.4-pxe.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-pxe.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.4/tongtu-1.0.4-pxe.exe) |
+| Windows x64 | [tongtu-1.0.5-windows-x64.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-windows-x64.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-windows-x64.exe) |
+| Android | [tongtu-1.0.5.apk](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk) |
+| PXE | [tongtu-1.0.5-pxe.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-pxe.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-pxe.exe) |
 
 ## 自动更新清单
 
