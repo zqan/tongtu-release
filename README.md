@@ -1,10 +1,9 @@
 # 通途成品仓库
 
-局域网文件共享与加密聊天套件 **通途（Tongtu）** 的公开成品仓库：Windows Win32 原生程序、Android 客户端与 PXE 装机外挂。仓库与成品统一托管在 GitHub，Gitee 仓库已废弃。
+局域网文件共享与加密聊天套件 **通途（Tongtu）** 的公开成品仓库：Windows Win32 原生程序与 Android 客户端。仓库与成品统一托管在 GitHub，Gitee 仓库已废弃。
 
 - Windows：FTP / HTTP / WebDAV / S3 / TFTP / DLNA 六服务、LocalSend v2.2、SMB 脚本、局域网端到端加密聊天与插件
 - Android：本机五项服务、协议客户端、文件同步、加密聊天与插件
-- PXE：局域网 UEFI x64 网络装机外挂
 
 ## 最新版本
 
@@ -14,7 +13,6 @@
 |---|---|---|
 | Windows x64 | [tongtu-1.0.5-windows-x64.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-windows-x64.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-windows-x64.exe) |
 | Android | [tongtu-1.0.5.apk](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5.apk) |
-| PXE | [tongtu-1.0.5-pxe.exe](https://ghproxy.io/https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-pxe.exe) | [GitHub 直链](https://github.com/zqan/tongtu-release/releases/download/tongtu-1.0.5/tongtu-1.0.5-pxe.exe) |
 
 ## 自动更新清单
 
